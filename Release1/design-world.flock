@@ -1,0 +1,315 @@
+{
+  "blocks": {
+    "languageVersion": 0,
+    "blocks": [
+      {
+        "type": "start",
+        "id": "A1#q5}D5@W_jb0}u=.SW",
+        "x": 10,
+        "y": 10,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "set_sky_color",
+              "id": "$ulx,2BgG|+,}YcRK;eC",
+              "inputs": {
+                "COLOR": {
+                  "shadow": {
+                    "type": "colour",
+                    "id": "69{:8l^~`Q0X,Zd84yue",
+                    "fields": {
+                      "COLOR": "#6495ed"
+                    }
+                  },
+                  "block": {
+                    "type": "lists_create_with",
+                    "id": "$SG8_8Gx5KZt,,+%ifPq",
+                    "inline": true,
+                    "extraState": {
+                      "itemCount": 2
+                    },
+                    "inputs": {
+                      "ADD0": {
+                        "shadow": {
+                          "type": "colour",
+                          "id": "-S]`@heX?AxmD|fuukoX",
+                          "fields": {
+                            "COLOR": "#66ffff"
+                          }
+                        }
+                      },
+                      "ADD1": {
+                        "shadow": {
+                          "type": "colour",
+                          "id": "T;`!Q{zS((*]Z(YuiNUX",
+                          "fields": {
+                            "COLOR": "#ffcccc"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              },
+              "next": {
+                "block": {
+                  "type": "create_map",
+                  "id": "+y[kk0}?OEm,*!weuXnd",
+                  "fields": {
+                    "MAP_NAME": "random_hills.png"
+                  },
+                  "inputs": {
+                    "MATERIAL": {
+                      "shadow": {
+                        "type": "material",
+                        "id": "bTs8%l-W6wpYVj,u@I?e",
+                        "fields": {
+                          "TEXTURE_SET": "none.png"
+                        },
+                        "inputs": {
+                          "BASE_COLOR": {
+                            "shadow": {
+                              "type": "colour",
+                              "id": "J|UC(0L|;z[PFo@IJ7[c",
+                              "fields": {
+                                "COLOR": "#71bc78"
+                              }
+                            }
+                          },
+                          "ALPHA": {
+                            "shadow": {
+                              "type": "math_number",
+                              "id": "G;4V;tZQ]Ba9@02+)w(4",
+                              "fields": {
+                                "NUM": 1
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "block": {
+                        "type": "material",
+                        "id": "bTs8%l-W6wpYVj,u@I?e",
+                        "fields": {
+                          "TEXTURE_SET": "wiggles.png"
+                        },
+                        "inputs": {
+                          "BASE_COLOR": {
+                            "shadow": {
+                              "type": "colour",
+                              "id": "J|UC(0L|;z[PFo@IJ7[c",
+                              "fields": {
+                                "COLOR": "#ff9966"
+                              }
+                            }
+                          },
+                          "ALPHA": {
+                            "shadow": {
+                              "type": "math_number",
+                              "id": "G;4V;tZQ]Ba9@02+)w(4",
+                              "fields": {
+                                "NUM": 1
+                              }
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "xIhOZV0Rx=:QDl1.^[(I",
+        "x": 10,
+        "y": 254,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "load_multi_object",
+              "id": "~8iLAl{20CHAuwviJuFA",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "rx:0u;gMCF%,*HW69n~%"
+                },
+                "MODELS": "tree3.glb"
+              },
+              "inputs": {
+                "SCALE": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "49Pa=SZ[W-@{aiYYo/Zw",
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "2pA;PM+LL^5KLqiCsQPZ",
+                    "fields": {
+                      "NUM": 5
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "E7OuQ/,1NSTIYnL.HJGI",
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "o87-7@181.~{?=Idws],",
+                    "fields": {
+                      "NUM": 4
+                    }
+                  }
+                },
+                "COLORS": {
+                  "shadow": {
+                    "type": "lists_create_with",
+                    "id": "K8AYlMyOJ2A=1I/E2dQE",
+                    "inline": true,
+                    "extraState": {
+                      "itemCount": 2
+                    },
+                    "inputs": {
+                      "ADD0": {
+                        "shadow": {
+                          "type": "colour",
+                          "id": "C]9W~i4LNWuKN0_s-lSB",
+                          "fields": {
+                            "COLOR": "#403c3c"
+                          }
+                        }
+                      },
+                      "ADD1": {
+                        "shadow": {
+                          "type": "colour",
+                          "id": "I`7t~0MkBDGGz]HEg~2=",
+                          "fields": {
+                            "COLOR": "#312616"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "type": "start",
+        "id": "Q;PNH{_q,o_uV./c|kZf",
+        "x": 10,
+        "y": 498,
+        "inputs": {
+          "DO": {
+            "block": {
+              "type": "load_multi_object",
+              "id": "R#kqR6O{}AUQkv0IQg+`",
+              "extraState": "<mutation xmlns=\"http://www.w3.org/1999/xhtml\" has_do=\"false\"></mutation>",
+              "fields": {
+                "ID_VAR": {
+                  "id": "y_7I;P*ttCii#nq.u1gq"
+                },
+                "MODELS": "tree3.glb"
+              },
+              "inputs": {
+                "SCALE": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "PL=fd?fW3$VG!fh6s.2k",
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "X": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "HkKQWuk:}TuHCT~I06tT",
+                    "fields": {
+                      "NUM": 6
+                    }
+                  }
+                },
+                "Y": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "Go!Z.^|Nv7,rML{1p$t%",
+                    "fields": {
+                      "NUM": 0
+                    }
+                  }
+                },
+                "Z": {
+                  "shadow": {
+                    "type": "math_number",
+                    "id": "SeHqrs9c2vQ!E,:}O[M3",
+                    "fields": {
+                      "NUM": 1
+                    }
+                  }
+                },
+                "COLORS": {
+                  "shadow": {
+                    "type": "lists_create_with",
+                    "id": "q+|kpu@b2xog#[wZV{Wt",
+                    "inline": true,
+                    "extraState": {
+                      "itemCount": 2
+                    },
+                    "inputs": {
+                      "ADD0": {
+                        "shadow": {
+                          "type": "colour",
+                          "id": "phqQPhlF[g(vgj1xQqD6",
+                          "fields": {
+                            "COLOR": "#403c3c"
+                          }
+                        }
+                      },
+                      "ADD1": {
+                        "shadow": {
+                          "type": "colour",
+                          "id": "P/92~BEE_6(U/*J2;9i[",
+                          "fields": {
+                            "COLOR": "#312616"
+                          }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "variables": [
+    {
+      "name": "tree1",
+      "id": "rx:0u;gMCF%,*HW69n~%"
+    },
+    {
+      "name": "tree2",
+      "id": "y_7I;P*ttCii#nq.u1gq"
+    }
+  ]
+}
